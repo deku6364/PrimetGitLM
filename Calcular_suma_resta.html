@@ -41,6 +41,7 @@
                 <label for="num2">Segundo número:</label>
                 <input type="text" id="num2">
             </div>
+<<<<<<< HEAD
             <input type="button" value="Calcular suma"  onclick="calcularSuma()">
         </form>
 
@@ -51,13 +52,29 @@
 
         <form>
             <input type="button" value="Calcular multiplicación"  style="background-color: blue;" onclick="multiplicar()">
+=======
+            <input type="button" value="Calcular suma"  style="background-color:red;" onclick="calcularSuma()">
+        </form>
+
+        <form>
+            <input type="button" value="Calcular resta"  style="background-color:green;" onclick="resta()">
+        </form>
+
+        <form>
+            <input type="button" value="Calcular multiplicación"  style="background-color: orange;" onclick="multiplicación()">
+        </form>
+
+
+        <form>
+            <input type="button" value="Calcular division"  style="background-color: blue;" onclick="division()">
+>>>>>>> cociente
         </form>
 
 
         <div id="resultado"></div>
     </div>
 </div>
-
+<!-- Hice el commit de multiplciacion luego de poner division, pero gracias a este comentario, esta solucionado -->
 <script>
 function calcularSuma() {
     // Obtener los valores de los campos de entrada
@@ -95,6 +112,7 @@ function resta() {
     }
 }
 
+<<<<<<< HEAD
 function multiplicar() {
     // Obtener los valores de los campos de entrada
     var num1 = parseFloat(document.getElementById("num1").value);
@@ -109,13 +127,51 @@ function multiplicar() {
         document.getElementById("resultado").innerHTML = "El resultado de la multiplicación es: " + multiplicacion;
     } else {
         // Mostrar un mensaje de error si los valores no son números
+=======
+function multiplicación() {
+    //Obtener los valores de los campos de entrada
+    var num1 = parseFloat(document.getElementById("num1").value);
+    var num2 = parseFloat(document.getElementById("num2").value);
+
+    //Verificar si ambos valores son números
+    if (!isNaN(num1) && !isNaN(num2)) {
+        //Calcular la multiplicación
+        var multiplicacion = num1 * num2;
+
+        //Mostrar el resultado en el elemento con id "resultado"
+        document.getElementById("resultado").innerHTML = "El resultado de la multiplicación es: " + multiplicacion;
+    } else {
+        //Mostrar un mensaje de error si los valores no son números
+        document.getElementById("resultado").innerHTML = "Por favor, ingrese dos números válidos.";
+    }
+}
+
+
+function division() {
+    //Obtener los valores de los campos de entrada
+    var num1 = parseFloat(document.getElementById("num1").value);
+    var num2 = parseFloat(document.getElementById("num2").value);
+
+    //Verificar si ambos valores son números
+    if (!isNaN(num1) && !isNaN(num2)) {
+        //Calcular la division
+        var division = num1 / num2;
+
+        //Mostrar el resultado en el elemento con id "resultado"
+        document.getElementById("resultado").innerHTML = "El resultado de la division es: " + division;
+    } else {
+        //Mostrar un mensaje de error si los valores no son números
+>>>>>>> cociente
         document.getElementById("resultado").innerHTML = "Por favor, ingrese dos números válidos.";
     }
 }
 
 
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> cociente
 </script>
 
 </body>
